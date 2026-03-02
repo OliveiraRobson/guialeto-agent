@@ -1,0 +1,24 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.log
+*.cache
+
+# ASP.NET
+appsettings.Development.json
+
+# Secrets — never commit real keys
+# appsettings.json is committed but WITHOUT real keys (use env vars or user-secrets in dev)
+
+# Node / Frontend
+node_modules/
+dist/
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
